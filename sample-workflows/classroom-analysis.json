@@ -1,0 +1,18 @@
+{
+  "name": "classroom-analysis",
+  "dag": {
+    "nodes": {
+      "vision": { "type": "vision", "resources": { "gpu": 1 } },
+      "context": { "type": "language", "resources": { "gpu": 0 } },
+      "planning": { "type": "planning", "resources": { "gpu": 0 } },
+      "review": { "type": "analysis", "resources": { "gpu": 0 } }
+    },
+    "edges": [
+      ["vision", "context"],
+      ["context", "planning"],
+      ["planning", "review"]
+    ],
+    "entry": "vision",
+    "exit": "review"
+  }
+}

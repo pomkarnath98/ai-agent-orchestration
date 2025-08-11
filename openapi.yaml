@@ -1,0 +1,23 @@
+openapi: 3.1.0
+info:
+  title: AI Agent Orchestrator API
+  version: 0.2.0
+paths:
+  /agents/register:
+    post:
+      summary: Register an agent
+  /agents/heartbeat:
+    post:
+      summary: Agent heartbeat
+  /agents/health:
+    get:
+      summary: Get agent pool health
+  /workflow/create:
+    post:
+      summary: Create workflow
+  /task/submit:
+    post:
+      summary: Submit a task for a workflow
+  /task/{id}/status:
+    get:
+      summary: Get task status
